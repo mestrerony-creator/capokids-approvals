@@ -1,0 +1,831 @@
+{
+  "built_at": "20261128130520",
+  "source_html_mtime": 1795739502.5718334,
+  "stats": {
+    "posts.json": 103,
+    "local": 204,
+    "tree-original": 124,
+    "tree-capokids-buffer-media-2": 8
+  },
+  "unhosted_copied": [
+    {
+      "path": "media/capokids-1-consistency.mp4",
+      "bytes": 5359215
+    },
+    {
+      "path": "media/capokids-2-variety.mp4",
+      "bytes": 5681133
+    },
+    {
+      "path": "media/capokids-2026-10-20-1-consistency.mp4",
+      "bytes": 6009943
+    },
+    {
+      "path": "media/capokids-2026-10-20-2-variety.mp4",
+      "bytes": 7606138
+    },
+    {
+      "path": "media/capokids-2026-10-20-3-growth.mp4",
+      "bytes": 5698937
+    },
+    {
+      "path": "media/capokids-2026-10-20-4-connection.mp4",
+      "bytes": 8922822
+    },
+    {
+      "path": "media/capokids-2026-10-20-5-contribution.mp4",
+      "bytes": 4337783
+    },
+    {
+      "path": "media/capokids-2026-10-20-6-significance.mp4",
+      "bytes": 6832245
+    },
+    {
+      "path": "media/capokids-2026-10-20-km1-dance-crew.mp4",
+      "bytes": 7178108
+    },
+    {
+      "path": "media/capokids-2026-10-20-km2-need-for-speed.jpg",
+      "bytes": 251288
+    },
+    {
+      "path": "media/capokids-2026-10-20-km3-upside-down.mp4",
+      "bytes": 3750799
+    },
+    {
+      "path": "media/capokids-2026-10-20-km4-some-bunny.jpg",
+      "bytes": 217143
+    },
+    {
+      "path": "media/capokids-2026-10-20-km5-masterpiece.jpg",
+      "bytes": 203119
+    },
+    {
+      "path": "media/capokids-2026-10-20-km6-big-pad.mp4",
+      "bytes": 4174533
+    },
+    {
+      "path": "media/capokids-2026-10-20-tip1-name-moves.jpg",
+      "bytes": 237152
+    },
+    {
+      "path": "media/capokids-2026-10-20-tip2-sloth-stretch.jpg",
+      "bytes": 289735
+    },
+    {
+      "path": "media/capokids-2026-10-20-tip3-chalk-zoo.jpg",
+      "bytes": 386829
+    },
+    {
+      "path": "media/capokids-2026-10-27-1-consistency-tiktok.mp4",
+      "bytes": 8844714
+    },
+    {
+      "path": "media/capokids-2026-10-27-1-consistency.mp4",
+      "bytes": 7269094
+    },
+    {
+      "path": "media/capokids-2026-10-27-km-dance-break-tiktok.mp4",
+      "bytes": 6981422
+    },
+    {
+      "path": "media/capokids-2026-10-27-km-dance-break.mp4",
+      "bytes": 5399978
+    },
+    {
+      "path": "media/capokids-2026-10-27-tip-mix-it-tiktok.jpg",
+      "bytes": 308316
+    },
+    {
+      "path": "media/capokids-2026-10-27-tip-mix-it.jpg",
+      "bytes": 243909
+    },
+    {
+      "path": "media/capokids-2026-10-28-2-variety-tiktok.mp4",
+      "bytes": 8273156
+    },
+    {
+      "path": "media/capokids-2026-10-28-2-variety.mp4",
+      "bytes": 6790539
+    },
+    {
+      "path": "media/capokids-2026-10-28-km-trio-tiktok.jpg",
+      "bytes": 326529
+    },
+    {
+      "path": "media/capokids-2026-10-28-km-trio.jpg",
+      "bytes": 273956
+    },
+    {
+      "path": "media/capokids-2026-10-28-tip-playdate-relay-tiktok.jpg",
+      "bytes": 588506
+    },
+    {
+      "path": "media/capokids-2026-10-28-tip-playdate-relay.jpg",
+      "bytes": 514481
+    },
+    {
+      "path": "media/capokids-2026-10-29-3-growth-tiktok.mp4",
+      "bytes": 8039839
+    },
+    {
+      "path": "media/capokids-2026-10-29-3-growth.mp4",
+      "bytes": 6621086
+    },
+    {
+      "path": "media/capokids-2026-10-29-km-memory-match-tiktok.mp4",
+      "bytes": 2538657
+    },
+    {
+      "path": "media/capokids-2026-10-29-km-memory-match.mp4",
+      "bytes": 2004516
+    },
+    {
+      "path": "media/capokids-2026-10-29-tip-feelings-colors-tiktok.jpg",
+      "bytes": 215331
+    },
+    {
+      "path": "media/capokids-2026-10-29-tip-feelings-colors.jpg",
+      "bytes": 177746
+    },
+    {
+      "path": "media/capokids-2026-11-06-flyer-preschool-tiktok.jpg",
+      "bytes": 417240
+    },
+    {
+      "path": "media/capokids-2026-11-06-flyer-preschool.jpg",
+      "bytes": 384709
+    },
+    {
+      "path": "media/capokids-2026-11-06-tip-cleanup-dj-tiktok.jpg",
+      "bytes": 393425
+    },
+    {
+      "path": "media/capokids-2026-11-06-tip-cleanup-dj.jpg",
+      "bytes": 319448
+    },
+    {
+      "path": "media/capokids-2026-11-07-tip-heart-hunt-tiktok.jpg",
+      "bytes": 341998
+    },
+    {
+      "path": "media/capokids-2026-11-07-tip-heart-hunt.jpg",
+      "bytes": 293191
+    },
+    {
+      "path": "media/capokids-2026-11-08-tip-crew-call-tiktok.jpg",
+      "bytes": 368360
+    },
+    {
+      "path": "media/capokids-2026-11-08-tip-crew-call.jpg",
+      "bytes": 302390
+    },
+    {
+      "path": "media/capokids-2026-11-08-tip-teach-me-tiktok.jpg",
+      "bytes": 227642
+    },
+    {
+      "path": "media/capokids-2026-11-08-tip-teach-me.jpg",
+      "bytes": 176863
+    },
+    {
+      "path": "media/capokids-2026-11-09-tip-circle-question-tiktok.jpg",
+      "bytes": 285726
+    },
+    {
+      "path": "media/capokids-2026-11-09-tip-circle-question.jpg",
+      "bytes": 240565
+    },
+    {
+      "path": "media/capokids-2026-11-10-3-growth-tiktok.mp4",
+      "bytes": 8192446
+    },
+    {
+      "path": "media/capokids-2026-11-10-3-growth.mp4",
+      "bytes": 6399040
+    },
+    {
+      "path": "media/capokids-2026-11-10-km-circle-time-tiktok.mp4",
+      "bytes": 6632702
+    },
+    {
+      "path": "media/capokids-2026-11-10-km-circle-time.mp4",
+      "bytes": 5921640
+    },
+    {
+      "path": "media/capokids-2026-11-21-flyer-batizado-tiktok.jpg",
+      "bytes": 510557
+    },
+    {
+      "path": "media/capokids-2026-11-21-flyer-batizado.jpg",
+      "bytes": 457186
+    },
+    {
+      "path": "media/capokids-2026-12-04-3-growth.mp4",
+      "bytes": 4578254
+    },
+    {
+      "path": "media/capokids-2026-12-04-km-letter-time-tiktok.mp4",
+      "bytes": 4756707
+    },
+    {
+      "path": "media/capokids-2026-12-04-km-letter-time.mp4",
+      "bytes": 4746818
+    },
+    {
+      "path": "media/capokids-2026-12-04-tip-cheer-them-on-tiktok.mp4",
+      "bytes": 3033426
+    },
+    {
+      "path": "media/capokids-2026-12-04-tip-cheer-them-on.mp4",
+      "bytes": 3051674
+    },
+    {
+      "path": "media/capokids-2026-12-05-4-connection-tiktok.mp4",
+      "bytes": 4203284
+    },
+    {
+      "path": "media/capokids-2026-12-05-4-connection.mp4",
+      "bytes": 4204327
+    },
+    {
+      "path": "media/capokids-2026-12-05-km-thats-the-spirit-tiktok.mp4",
+      "bytes": 4944093
+    },
+    {
+      "path": "media/capokids-2026-12-05-km-thats-the-spirit.mp4",
+      "bytes": 4987248
+    },
+    {
+      "path": "media/capokids-2026-12-05-tip-dress-up-hour-tiktok.mp4",
+      "bytes": 3994922
+    },
+    {
+      "path": "media/capokids-2026-12-05-tip-dress-up-hour.mp4",
+      "bytes": 4014572
+    },
+    {
+      "path": "media/capokids-2026-12-06-5-contribution-tiktok.mp4",
+      "bytes": 4160438
+    },
+    {
+      "path": "media/capokids-2026-12-06-5-contribution.mp4",
+      "bytes": 4067010
+    },
+    {
+      "path": "media/capokids-2026-12-06-km-hold-it-up-tiktok.mp4",
+      "bytes": 3634828
+    },
+    {
+      "path": "media/capokids-2026-12-06-km-hold-it-up.mp4",
+      "bytes": 3550580
+    },
+    {
+      "path": "media/capokids-2026-12-06-tip-play-together-tiktok.mp4",
+      "bytes": 2597848
+    },
+    {
+      "path": "media/capokids-2026-12-06-tip-play-together.mp4",
+      "bytes": 2563305
+    },
+    {
+      "path": "media/capokids-2026-12-07-6-significance-tiktok.mp4",
+      "bytes": 4099941
+    },
+    {
+      "path": "media/capokids-2026-12-07-6-significance.mp4",
+      "bytes": 4145663
+    },
+    {
+      "path": "media/capokids-2026-12-07-km-cartwheel-cut-tiktok.mp4",
+      "bytes": 3918148
+    },
+    {
+      "path": "media/capokids-2026-12-07-km-cartwheel-cut.mp4",
+      "bytes": 3901833
+    },
+    {
+      "path": "media/capokids-2026-12-07-tip-scribble-station-tiktok.mp4",
+      "bytes": 4412926
+    },
+    {
+      "path": "media/capokids-2026-12-07-tip-scribble-station.mp4",
+      "bytes": 4399322
+    },
+    {
+      "path": "media/capokids-2026-12-08-1-variety-tiktok.mp4",
+      "bytes": 6614628
+    },
+    {
+      "path": "media/capokids-2026-12-08-1-variety.mp4",
+      "bytes": 8173386
+    },
+    {
+      "path": "media/capokids-2026-12-08-km-front-row-tiktok.mp4",
+      "bytes": 3773747
+    },
+    {
+      "path": "media/capokids-2026-12-08-km-front-row.mp4",
+      "bytes": 5633566
+    },
+    {
+      "path": "media/capokids-2026-12-08-tip-sort-it-out-tiktok.mp4",
+      "bytes": 6458131
+    },
+    {
+      "path": "media/capokids-2026-12-08-tip-sort-it-out.mp4",
+      "bytes": 7694239
+    },
+    {
+      "path": "media/capokids-2026-12-09-2-consistency-tiktok.mp4",
+      "bytes": 5437311
+    },
+    {
+      "path": "media/capokids-2026-12-09-2-consistency.mp4",
+      "bytes": 9373741
+    },
+    {
+      "path": "media/capokids-2026-12-09-km-handstand-hero-tiktok.mp4",
+      "bytes": 3585492
+    },
+    {
+      "path": "media/capokids-2026-12-09-km-handstand-hero.mp4",
+      "bytes": 3242994
+    },
+    {
+      "path": "media/capokids-2026-12-09-tip-thread-it-tiktok.mp4",
+      "bytes": 4905795
+    },
+    {
+      "path": "media/capokids-2026-12-09-tip-thread-it.mp4",
+      "bytes": 5182546
+    },
+    {
+      "path": "media/capokids-2026-12-10-3-growth-tiktok.mp4",
+      "bytes": 6059322
+    },
+    {
+      "path": "media/capokids-2026-12-10-3-growth.mp4",
+      "bytes": 7167458
+    },
+    {
+      "path": "media/capokids-2026-12-10-km-switch-it-up-tiktok.mp4",
+      "bytes": 4305143
+    },
+    {
+      "path": "media/capokids-2026-12-10-km-switch-it-up.mp4",
+      "bytes": 7682542
+    },
+    {
+      "path": "media/capokids-2026-12-10-tip-doodle-date-tiktok.mp4",
+      "bytes": 7454423
+    },
+    {
+      "path": "media/capokids-2026-12-10-tip-doodle-date.mp4",
+      "bytes": 7550023
+    },
+    {
+      "path": "media/capokids-2026-12-11-4-connection-tiktok.mp4",
+      "bytes": 3864669
+    },
+    {
+      "path": "media/capokids-2026-12-11-4-connection.mp4",
+      "bytes": 5728550
+    },
+    {
+      "path": "media/capokids-3-growth.mp4",
+      "bytes": 4724155
+    },
+    {
+      "path": "media/capokids-4-connection.mp4",
+      "bytes": 4835352
+    },
+    {
+      "path": "media/capokids-5-contribution.mp4",
+      "bytes": 6103374
+    },
+    {
+      "path": "media/capokids-6-importance.mp4",
+      "bytes": 3592647
+    },
+    {
+      "path": "media/posters/capokids-1-consistency.jpg",
+      "bytes": 69882
+    },
+    {
+      "path": "media/posters/capokids-2-variety.jpg",
+      "bytes": 59895
+    },
+    {
+      "path": "media/posters/capokids-2026-10-20-1-consistency.jpg",
+      "bytes": 61499
+    },
+    {
+      "path": "media/posters/capokids-2026-10-20-2-variety.jpg",
+      "bytes": 57119
+    },
+    {
+      "path": "media/posters/capokids-2026-10-20-3-growth.jpg",
+      "bytes": 72210
+    },
+    {
+      "path": "media/posters/capokids-2026-10-20-4-connection.jpg",
+      "bytes": 36654
+    },
+    {
+      "path": "media/posters/capokids-2026-10-20-5-contribution.jpg",
+      "bytes": 67668
+    },
+    {
+      "path": "media/posters/capokids-2026-10-20-6-significance.jpg",
+      "bytes": 56677
+    },
+    {
+      "path": "media/posters/capokids-2026-10-20-km1-dance-crew.jpg",
+      "bytes": 56033
+    },
+    {
+      "path": "media/posters/capokids-2026-10-20-km3-upside-down.jpg",
+      "bytes": 41766
+    },
+    {
+      "path": "media/posters/capokids-2026-10-20-km6-big-pad.jpg",
+      "bytes": 39482
+    },
+    {
+      "path": "media/posters/capokids-2026-10-27-1-consistency.jpg",
+      "bytes": 74804
+    },
+    {
+      "path": "media/posters/capokids-2026-10-27-km-dance-break.jpg",
+      "bytes": 56684
+    },
+    {
+      "path": "media/posters/capokids-2026-10-28-2-variety.jpg",
+      "bytes": 56575
+    },
+    {
+      "path": "media/posters/capokids-2026-10-29-3-growth.jpg",
+      "bytes": 65634
+    },
+    {
+      "path": "media/posters/capokids-2026-10-29-km-memory-match.jpg",
+      "bytes": 32461
+    },
+    {
+      "path": "media/posters/capokids-2026-10-30-4-connection.jpg",
+      "bytes": 59765
+    },
+    {
+      "path": "media/posters/capokids-2026-10-30-km-costume-rehearsal.jpg",
+      "bytes": 28947
+    },
+    {
+      "path": "media/posters/capokids-2026-10-31-5-contribution.jpg",
+      "bytes": 82820
+    },
+    {
+      "path": "media/posters/capokids-2026-10-31-km-halloween-dance.jpg",
+      "bytes": 28478
+    },
+    {
+      "path": "media/posters/capokids-2026-11-01-6-significance.jpg",
+      "bytes": 72363
+    },
+    {
+      "path": "media/posters/capokids-2026-11-01-km-kick-line.jpg",
+      "bytes": 43369
+    },
+    {
+      "path": "media/posters/capokids-2026-11-02-1-consistency.jpg",
+      "bytes": 64970
+    },
+    {
+      "path": "media/posters/capokids-2026-11-02-km-ribbon-storm.jpg",
+      "bytes": 44821
+    },
+    {
+      "path": "media/posters/capokids-2026-11-03-2-variety.jpg",
+      "bytes": 74265
+    },
+    {
+      "path": "media/posters/capokids-2026-11-03-km-upside-down-crew.jpg",
+      "bytes": 35857
+    },
+    {
+      "path": "media/posters/capokids-2026-11-04-3-growth.jpg",
+      "bytes": 63157
+    },
+    {
+      "path": "media/posters/capokids-2026-11-04-km-one-on-one.jpg",
+      "bytes": 34331
+    },
+    {
+      "path": "media/posters/capokids-2026-11-05-4-connection.jpg",
+      "bytes": 71567
+    },
+    {
+      "path": "media/posters/capokids-2026-11-05-km-visitor.jpg",
+      "bytes": 46276
+    },
+    {
+      "path": "media/posters/capokids-2026-11-06-5-contribution.jpg",
+      "bytes": 57831
+    },
+    {
+      "path": "media/posters/capokids-2026-11-06-km-circle-up.jpg",
+      "bytes": 55826
+    },
+    {
+      "path": "media/posters/capokids-2026-11-07-6-significance.jpg",
+      "bytes": 62732
+    },
+    {
+      "path": "media/posters/capokids-2026-11-07-km-roda-ready.jpg",
+      "bytes": 42512
+    },
+    {
+      "path": "media/posters/capokids-2026-11-08-1-consistency.jpg",
+      "bytes": 72562
+    },
+    {
+      "path": "media/posters/capokids-2026-11-08-km-lab-partners.jpg",
+      "bytes": 31159
+    },
+    {
+      "path": "media/posters/capokids-2026-11-09-2-variety.jpg",
+      "bytes": 94313
+    },
+    {
+      "path": "media/posters/capokids-2026-11-09-km-ginga-duo.jpg",
+      "bytes": 28630
+    },
+    {
+      "path": "media/posters/capokids-2026-11-10-3-growth.jpg",
+      "bytes": 41862
+    },
+    {
+      "path": "media/posters/capokids-2026-11-10-km-circle-time.jpg",
+      "bytes": 96768
+    },
+    {
+      "path": "media/posters/capokids-2026-11-11-4-connection.jpg",
+      "bytes": 85360
+    },
+    {
+      "path": "media/posters/capokids-2026-11-11-camp-veterans-today.jpg",
+      "bytes": 28177
+    },
+    {
+      "path": "media/posters/capokids-2026-11-11-km-drum-roll.jpg",
+      "bytes": 52732
+    },
+    {
+      "path": "media/posters/capokids-2026-11-12-5-contribution.jpg",
+      "bytes": 112153
+    },
+    {
+      "path": "media/posters/capokids-2026-11-12-km-roda-time.jpg",
+      "bytes": 58902
+    },
+    {
+      "path": "media/posters/capokids-2026-11-13-6-significance.jpg",
+      "bytes": 57106
+    },
+    {
+      "path": "media/posters/capokids-2026-11-13-km-favorite-people.jpg",
+      "bytes": 30044
+    },
+    {
+      "path": "media/posters/capokids-2026-11-14-1-consistency.jpg",
+      "bytes": 83432
+    },
+    {
+      "path": "media/posters/capokids-2026-11-14-camp-days-in.jpg",
+      "bytes": 31264
+    },
+    {
+      "path": "media/posters/capokids-2026-11-14-km-cartwheel-crew.jpg",
+      "bytes": 48980
+    },
+    {
+      "path": "media/posters/capokids-2026-11-15-2-variety.jpg",
+      "bytes": 50320
+    },
+    {
+      "path": "media/posters/capokids-2026-11-15-km-lab-day.jpg",
+      "bytes": 42681
+    },
+    {
+      "path": "media/posters/capokids-2026-11-16-3-growth.jpg",
+      "bytes": 65625
+    },
+    {
+      "path": "media/posters/capokids-2026-11-16-camp-bee-ridge-tg.jpg",
+      "bytes": 35579
+    },
+    {
+      "path": "media/posters/capokids-2026-11-16-km-circle-up.jpg",
+      "bytes": 55824
+    },
+    {
+      "path": "media/posters/capokids-2026-11-17-4-connection.jpg",
+      "bytes": 64715
+    },
+    {
+      "path": "media/posters/capokids-2026-11-17-camp-lwr-tg.jpg",
+      "bytes": 34527
+    },
+    {
+      "path": "media/posters/capokids-2026-11-17-km-look-at-her-go.jpg",
+      "bytes": 67147
+    },
+    {
+      "path": "media/posters/capokids-2026-11-18-5-contribution.jpg",
+      "bytes": 46766
+    },
+    {
+      "path": "media/posters/capokids-2026-11-18-camp-proctor-tg.jpg",
+      "bytes": 31831
+    },
+    {
+      "path": "media/posters/capokids-2026-11-18-km-ginga-mode.jpg",
+      "bytes": 45084
+    },
+    {
+      "path": "media/posters/capokids-2026-11-19-6-significance.jpg",
+      "bytes": 71357
+    },
+    {
+      "path": "media/posters/capokids-2026-11-19-km-big-roda.jpg",
+      "bytes": 58295
+    },
+    {
+      "path": "media/posters/capokids-2026-11-20-camp-schools-out.jpg",
+      "bytes": 35573
+    },
+    {
+      "path": "media/posters/capokids-2026-11-21-camp-off-the-couch.jpg",
+      "bytes": 32892
+    },
+    {
+      "path": "media/posters/capokids-2026-11-22-camp-last-call-tg.jpg",
+      "bytes": 31759
+    },
+    {
+      "path": "media/posters/capokids-2026-11-27-camp-winter-is-on.jpg",
+      "bytes": 31045
+    },
+    {
+      "path": "media/posters/capokids-2026-11-28-camp-move-all-break.jpg",
+      "bytes": 36962
+    },
+    {
+      "path": "media/posters/capokids-2026-11-30-camp-jan5-lwr.jpg",
+      "bytes": 35194
+    },
+    {
+      "path": "media/posters/capokids-2026-12-02-1-consistency.jpg",
+      "bytes": 52269
+    },
+    {
+      "path": "media/posters/capokids-2026-12-02-km-little-band.jpg",
+      "bytes": 38953
+    },
+    {
+      "path": "media/posters/capokids-2026-12-02-tip-tiny-taster.jpg",
+      "bytes": 37432
+    },
+    {
+      "path": "media/posters/capokids-2026-12-03-2-variety.jpg",
+      "bytes": 41613
+    },
+    {
+      "path": "media/posters/capokids-2026-12-03-km-roda-time.jpg",
+      "bytes": 33531
+    },
+    {
+      "path": "media/posters/capokids-2026-12-03-tip-one-more-page.jpg",
+      "bytes": 40990
+    },
+    {
+      "path": "media/posters/capokids-2026-12-04-3-growth.jpg",
+      "bytes": 28746
+    },
+    {
+      "path": "media/posters/capokids-2026-12-04-km-letter-time.jpg",
+      "bytes": 35176
+    },
+    {
+      "path": "media/posters/capokids-2026-12-04-tip-cheer-them-on.jpg",
+      "bytes": 39401
+    },
+    {
+      "path": "media/posters/capokids-2026-12-05-4-connection.jpg",
+      "bytes": 48139
+    },
+    {
+      "path": "media/posters/capokids-2026-12-05-camp-bee-ridge-winter.jpg",
+      "bytes": 34424
+    },
+    {
+      "path": "media/posters/capokids-2026-12-05-km-thats-the-spirit.jpg",
+      "bytes": 33399
+    },
+    {
+      "path": "media/posters/capokids-2026-12-05-tip-dress-up-hour.jpg",
+      "bytes": 31179
+    },
+    {
+      "path": "media/posters/capokids-2026-12-06-5-contribution.jpg",
+      "bytes": 68203
+    },
+    {
+      "path": "media/posters/capokids-2026-12-06-km-hold-it-up.jpg",
+      "bytes": 43469
+    },
+    {
+      "path": "media/posters/capokids-2026-12-06-tip-play-together.jpg",
+      "bytes": 30669
+    },
+    {
+      "path": "media/posters/capokids-2026-12-07-6-significance.jpg",
+      "bytes": 30057
+    },
+    {
+      "path": "media/posters/capokids-2026-12-07-km-cartwheel-cut.jpg",
+      "bytes": 30355
+    },
+    {
+      "path": "media/posters/capokids-2026-12-07-tip-scribble-station.jpg",
+      "bytes": 36783
+    },
+    {
+      "path": "media/posters/capokids-2026-12-08-1-variety.jpg",
+      "bytes": 38695
+    },
+    {
+      "path": "media/posters/capokids-2026-12-08-km-front-row.jpg",
+      "bytes": 59867
+    },
+    {
+      "path": "media/posters/capokids-2026-12-08-tip-sort-it-out.jpg",
+      "bytes": 100984
+    },
+    {
+      "path": "media/posters/capokids-2026-12-09-2-consistency.jpg",
+      "bytes": 50035
+    },
+    {
+      "path": "media/posters/capokids-2026-12-09-km-handstand-hero.jpg",
+      "bytes": 55851
+    },
+    {
+      "path": "media/posters/capokids-2026-12-09-tip-thread-it.jpg",
+      "bytes": 94282
+    },
+    {
+      "path": "media/posters/capokids-2026-12-10-3-growth.jpg",
+      "bytes": 38924
+    },
+    {
+      "path": "media/posters/capokids-2026-12-10-km-switch-it-up.jpg",
+      "bytes": 49886
+    },
+    {
+      "path": "media/posters/capokids-2026-12-10-tip-doodle-date.jpg",
+      "bytes": 91828
+    },
+    {
+      "path": "media/posters/capokids-2026-12-11-4-connection.jpg",
+      "bytes": 52718
+    },
+    {
+      "path": "media/posters/capokids-2026-12-12-camp-proctor-winter.jpg",
+      "bytes": 24513
+    },
+    {
+      "path": "media/posters/capokids-2026-12-19-camp-starts-monday.jpg",
+      "bytes": 35767
+    },
+    {
+      "path": "media/posters/capokids-3-growth.jpg",
+      "bytes": 63667
+    },
+    {
+      "path": "media/posters/capokids-4-connection.jpg",
+      "bytes": 54089
+    },
+    {
+      "path": "media/posters/capokids-5-contribution.jpg",
+      "bytes": 54810
+    },
+    {
+      "path": "media/posters/capokids-6-importance.jpg",
+      "bytes": 60367
+    }
+  ],
+  "unhosted_missing": [],
+  "jsdelivr_refs": 235,
+  "local_refs": 204
+}
