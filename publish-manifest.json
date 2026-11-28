@@ -1,12 +1,11 @@
 {
-  "built_at": "20261128131037",
-  "source_html_mtime": 1795739502.5718334,
+  "built_at": "20261128131647",
+  "source_html_mtime": 1795889785.086321,
   "stats": {
-    "posts.json": 146,
-    "local": 173,
+    "posts.json": 148,
+    "local": 181,
     "tree-original": 112,
-    "tree-capokids-buffer-media-2": 8,
-    "jsdelivr-demoted": 1
+    "tree-capokids-buffer-media-2": 8
   },
   "unhosted_copied": [
     {
@@ -268,6 +267,22 @@
     {
       "path": "media/capokids-2026-11-21-flyer-batizado.jpg",
       "bytes": 457186
+    },
+    {
+      "path": "media/capokids-2026-12-12-reel-flip-squad.mp4",
+      "bytes": 10262863
+    },
+    {
+      "path": "media/capokids-2026-12-13-reel-a-day-at-capokids.mp4",
+      "bytes": 8238021
+    },
+    {
+      "path": "media/capokids-2026-12-14-reel-preschool-to-flips.mp4",
+      "bytes": 8864962
+    },
+    {
+      "path": "media/capokids-2026-12-15-reel-winter-camp-highlights.mp4",
+      "bytes": 8312130
     },
     {
       "path": "media/capokids-3-growth.mp4",
@@ -682,6 +697,22 @@
       "bytes": 24513
     },
     {
+      "path": "media/posters/capokids-2026-12-12-reel-flip-squad.jpg",
+      "bytes": 34355
+    },
+    {
+      "path": "media/posters/capokids-2026-12-13-reel-a-day-at-capokids.jpg",
+      "bytes": 41213
+    },
+    {
+      "path": "media/posters/capokids-2026-12-14-reel-preschool-to-flips.jpg",
+      "bytes": 62098
+    },
+    {
+      "path": "media/posters/capokids-2026-12-15-reel-winter-camp-highlights.jpg",
+      "bytes": 36056
+    },
+    {
       "path": "media/posters/capokids-2026-12-19-camp-starts-monday.jpg",
       "bytes": 35767
     },
@@ -700,13 +731,9 @@
     {
       "path": "media/posters/capokids-6-importance.jpg",
       "bytes": 60367
-    },
-    {
-      "path": "media/capokids-2026-10-31-km-halloween-dance.mp4",
-      "bytes": 4162992
     }
   ],
   "unhosted_missing": [],
-  "jsdelivr_refs": 267,
-  "local_refs": 173
+  "jsdelivr_refs": 268,
+  "local_refs": 181
 }
