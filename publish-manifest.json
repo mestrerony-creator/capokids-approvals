@@ -1,12 +1,11 @@
 {
-  "built_at": "20261202130813",
-  "source_html_mtime": 1796234639.9209867,
+  "built_at": "20261202132054",
+  "source_html_mtime": 1796235639.7748337,
   "stats": {
-    "posts.json": 146,
-    "local": 214,
+    "posts.json": 194,
+    "local": 188,
     "tree-original": 112,
-    "tree-capokids-buffer-media-2": 8,
-    "tree-capokids-buffer-media-21": 2
+    "tree-capokids-buffer-media-2": 8
   },
   "unhosted_copied": [
     {
@@ -268,110 +267,6 @@
     {
       "path": "media/capokids-2026-11-21-flyer-batizado.jpg",
       "bytes": 457186
-    },
-    {
-      "path": "media/capokids-2026-12-11-km-spotlight-on-you-tiktok.mp4",
-      "bytes": 5520007
-    },
-    {
-      "path": "media/capokids-2026-12-11-km-spotlight-on-you.mp4",
-      "bytes": 5520007
-    },
-    {
-      "path": "media/capokids-2026-12-11-tip-tiny-table-crew-tiktok.mp4",
-      "bytes": 4740229
-    },
-    {
-      "path": "media/capokids-2026-12-11-tip-tiny-table-crew.mp4",
-      "bytes": 4740229
-    },
-    {
-      "path": "media/capokids-2026-12-12-km-all-hands-in-tiktok.mp4",
-      "bytes": 5606675
-    },
-    {
-      "path": "media/capokids-2026-12-12-km-all-hands-in.mp4",
-      "bytes": 5606675
-    },
-    {
-      "path": "media/capokids-2026-12-12-reel-flip-squad.mp4",
-      "bytes": 10262863
-    },
-    {
-      "path": "media/capokids-2026-12-12-tip-try-it-again-tiktok.mp4",
-      "bytes": 3299864
-    },
-    {
-      "path": "media/capokids-2026-12-12-tip-try-it-again.mp4",
-      "bytes": 3299864
-    },
-    {
-      "path": "media/capokids-2026-12-13-km-drum-roll-please-tiktok.mp4",
-      "bytes": 5186392
-    },
-    {
-      "path": "media/capokids-2026-12-13-km-drum-roll-please.mp4",
-      "bytes": 5186392
-    },
-    {
-      "path": "media/capokids-2026-12-13-reel-a-day-at-capokids.mp4",
-      "bytes": 8238021
-    },
-    {
-      "path": "media/capokids-2026-12-13-tip-kitchen-dance-party-tiktok.mp4",
-      "bytes": 4538340
-    },
-    {
-      "path": "media/capokids-2026-12-13-tip-kitchen-dance-party.mp4",
-      "bytes": 4538340
-    },
-    {
-      "path": "media/capokids-2026-12-14-km-brains-and-moves-tiktok.mp4",
-      "bytes": 5462947
-    },
-    {
-      "path": "media/capokids-2026-12-14-km-brains-and-moves.mp4",
-      "bytes": 5462947
-    },
-    {
-      "path": "media/capokids-2026-12-14-reel-preschool-to-flips.mp4",
-      "bytes": 8864962
-    },
-    {
-      "path": "media/capokids-2026-12-14-tip-homework-hack-tiktok.mp4",
-      "bytes": 5841027
-    },
-    {
-      "path": "media/capokids-2026-12-14-tip-homework-hack.mp4",
-      "bytes": 5841027
-    },
-    {
-      "path": "media/capokids-2026-12-15-5-contribution-tiktok.mp4",
-      "bytes": 5522035
-    },
-    {
-      "path": "media/capokids-2026-12-15-5-contribution.mp4",
-      "bytes": 5522035
-    },
-    {
-      "path": "media/capokids-2026-12-15-km-frame-worthy-tiktok.mp4",
-      "bytes": 4177814
-    },
-    {
-      "path": "media/capokids-2026-12-15-km-frame-worthy.mp4",
-      "bytes": 4177814
-    },
-    {
-      "path": "media/capokids-2026-12-15-reel-winter-camp-highlights.mp4",
-      "bytes": 8312130
-    },
-    {
-      "path": "media/capokids-2026-12-15-tip-flamingo-challenge-tiktok.mp4",
-      "bytes": 5462381
-    },
-    {
-      "path": "media/capokids-2026-12-15-tip-flamingo-challenge.mp4",
-      "bytes": 5462381
     },
     {
       "path": "media/capokids-3-growth.mp4",
@@ -679,27 +574,27 @@
     },
     {
       "path": "media/posters/capokids-2026-12-03-2-variety.jpg",
-      "bytes": 44887
+      "bytes": 55923
     },
     {
       "path": "media/posters/capokids-2026-12-03-km-roda-time.jpg",
-      "bytes": 34117
+      "bytes": 27117
     },
     {
       "path": "media/posters/capokids-2026-12-03-tip-one-more-page.jpg",
-      "bytes": 49350
+      "bytes": 39880
     },
     {
       "path": "media/posters/capokids-2026-12-04-3-growth.jpg",
-      "bytes": 38612
+      "bytes": 29045
     },
     {
       "path": "media/posters/capokids-2026-12-04-km-letter-time.jpg",
-      "bytes": 50836
+      "bytes": 37862
     },
     {
       "path": "media/posters/capokids-2026-12-04-tip-cheer-them-on.jpg",
-      "bytes": 52320
+      "bytes": 45748
     },
     {
       "path": "media/posters/capokids-2026-12-05-4-connection.jpg",
@@ -867,6 +762,6 @@
     }
   ],
   "unhosted_missing": [],
-  "jsdelivr_refs": 268,
-  "local_refs": 214
+  "jsdelivr_refs": 314,
+  "local_refs": 188
 }
