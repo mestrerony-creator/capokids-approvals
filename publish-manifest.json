@@ -1,9 +1,9 @@
 {
-  "built_at": "20261208124032",
-  "source_html_mtime": 1796751579.9746308,
+  "built_at": "20261208182856",
+  "source_html_mtime": 1796772500.9957824,
   "stats": {
-    "posts.json": 258,
-    "local": 229,
+    "posts.json": 264,
+    "local": 223,
     "tree-original": 112,
     "tree-capokids-buffer-media-2": 8
   },
@@ -267,30 +267,6 @@
     {
       "path": "media/capokids-2026-11-21-flyer-batizado.jpg",
       "bytes": 457186
-    },
-    {
-      "path": "media/capokids-2026-12-28-km-zoomie-oclock-tiktok.mp4",
-      "bytes": 4174332
-    },
-    {
-      "path": "media/capokids-2026-12-28-km-zoomie-oclock.mp4",
-      "bytes": 4174332
-    },
-    {
-      "path": "media/capokids-2026-12-28-tip-snip-squad-tiktok.mp4",
-      "bytes": 5066689
-    },
-    {
-      "path": "media/capokids-2026-12-28-tip-snip-squad.mp4",
-      "bytes": 5066689
-    },
-    {
-      "path": "media/capokids-2026-12-29-5-contribution-tiktok.mp4",
-      "bytes": 4617467
-    },
-    {
-      "path": "media/capokids-2026-12-29-5-contribution.mp4",
-      "bytes": 4617467
     },
     {
       "path": "media/capokids-3-growth.mp4",
@@ -926,6 +902,6 @@
     }
   ],
   "unhosted_missing": [],
-  "jsdelivr_refs": 378,
-  "local_refs": 229
+  "jsdelivr_refs": 384,
+  "local_refs": 223
 }
