@@ -1,9 +1,9 @@
 {
-  "built_at": "20261207200239",
-  "source_html_mtime": 1796691726.9875104,
+  "built_at": "20261207201102",
+  "source_html_mtime": 1796692233.3604252,
   "stats": {
-    "posts.json": 228,
-    "local": 250,
+    "posts.json": 258,
+    "local": 220,
     "tree-original": 112,
     "tree-capokids-buffer-media-2": 8
   },
@@ -267,126 +267,6 @@
     {
       "path": "media/capokids-2026-11-21-flyer-batizado.jpg",
       "bytes": 457186
-    },
-    {
-      "path": "media/capokids-2026-12-22-km-beat-drop-tiktok.mp4",
-      "bytes": 4307004
-    },
-    {
-      "path": "media/capokids-2026-12-22-km-beat-drop.mp4",
-      "bytes": 4307004
-    },
-    {
-      "path": "media/capokids-2026-12-22-tip-holiday-helpers-tiktok.mp4",
-      "bytes": 4642712
-    },
-    {
-      "path": "media/capokids-2026-12-22-tip-holiday-helpers.mp4",
-      "bytes": 4642712
-    },
-    {
-      "path": "media/capokids-2026-12-23-6-significance-tiktok.mp4",
-      "bytes": 4857045
-    },
-    {
-      "path": "media/capokids-2026-12-23-6-significance.mp4",
-      "bytes": 4857045
-    },
-    {
-      "path": "media/capokids-2026-12-23-km-dance-buddies-tiktok.mp4",
-      "bytes": 5329566
-    },
-    {
-      "path": "media/capokids-2026-12-23-km-dance-buddies.mp4",
-      "bytes": 5329566
-    },
-    {
-      "path": "media/capokids-2026-12-23-tip-move-of-the-day-tiktok.mp4",
-      "bytes": 4762216
-    },
-    {
-      "path": "media/capokids-2026-12-23-tip-move-of-the-day.mp4",
-      "bytes": 4762216
-    },
-    {
-      "path": "media/capokids-2026-12-24-1-consistency-tiktok.mp4",
-      "bytes": 4151985
-    },
-    {
-      "path": "media/capokids-2026-12-24-1-consistency.mp4",
-      "bytes": 4151985
-    },
-    {
-      "path": "media/capokids-2026-12-24-tip-stocking-note-tiktok.mp4",
-      "bytes": 5134180
-    },
-    {
-      "path": "media/capokids-2026-12-24-tip-stocking-note.mp4",
-      "bytes": 5134180
-    },
-    {
-      "path": "media/capokids-2026-12-25-2-variety-tiktok.mp4",
-      "bytes": 4704556
-    },
-    {
-      "path": "media/capokids-2026-12-25-2-variety.mp4",
-      "bytes": 4704556
-    },
-    {
-      "path": "media/capokids-2026-12-25-km-share-the-beat-tiktok.mp4",
-      "bytes": 4925061
-    },
-    {
-      "path": "media/capokids-2026-12-25-km-share-the-beat.mp4",
-      "bytes": 4925061
-    },
-    {
-      "path": "media/capokids-2026-12-25-tip-living-room-roda-tiktok.mp4",
-      "bytes": 4850466
-    },
-    {
-      "path": "media/capokids-2026-12-25-tip-living-room-roda.mp4",
-      "bytes": 4850466
-    },
-    {
-      "path": "media/capokids-2026-12-26-3-growth-tiktok.mp4",
-      "bytes": 4456914
-    },
-    {
-      "path": "media/capokids-2026-12-26-3-growth.mp4",
-      "bytes": 4456914
-    },
-    {
-      "path": "media/capokids-2026-12-26-km-wiggle-time-tiktok.mp4",
-      "bytes": 4821629
-    },
-    {
-      "path": "media/capokids-2026-12-26-km-wiggle-time.mp4",
-      "bytes": 4821629
-    },
-    {
-      "path": "media/capokids-2026-12-27-4-connection-tiktok.mp4",
-      "bytes": 4744580
-    },
-    {
-      "path": "media/capokids-2026-12-27-4-connection.mp4",
-      "bytes": 4744580
-    },
-    {
-      "path": "media/capokids-2026-12-27-km-tiny-artist-tiktok.mp4",
-      "bytes": 5319181
-    },
-    {
-      "path": "media/capokids-2026-12-27-km-tiny-artist.mp4",
-      "bytes": 5319181
-    },
-    {
-      "path": "media/capokids-2026-12-27-tip-routine-reset-tiktok.mp4",
-      "bytes": 4356093
-    },
-    {
-      "path": "media/capokids-2026-12-27-tip-routine-reset.mp4",
-      "bytes": 4356093
     },
     {
       "path": "media/capokids-3-growth.mp4",
@@ -1010,6 +890,6 @@
     }
   ],
   "unhosted_missing": [],
-  "jsdelivr_refs": 348,
-  "local_refs": 250
+  "jsdelivr_refs": 378,
+  "local_refs": 220
 }
