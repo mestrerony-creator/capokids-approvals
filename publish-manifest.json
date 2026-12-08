@@ -1,9 +1,9 @@
 {
-  "built_at": "20261207193727",
-  "source_html_mtime": 1796690218.4889178,
+  "built_at": "20261207194905",
+  "source_html_mtime": 1796690908.310861,
   "stats": {
-    "posts.json": 194,
-    "local": 284,
+    "posts.json": 228,
+    "local": 250,
     "tree-original": 112,
     "tree-capokids-buffer-media-2": 8
   },
@@ -269,126 +269,6 @@
       "bytes": 457186
     },
     {
-      "path": "media/capokids-2026-12-16-km-one-of-a-kind-tiktok.mp4",
-      "bytes": 4507118
-    },
-    {
-      "path": "media/capokids-2026-12-16-km-one-of-a-kind.mp4",
-      "bytes": 4507118
-    },
-    {
-      "path": "media/capokids-2026-12-16-tip-kitchen-drum-solo-tiktok.mp4",
-      "bytes": 4395711
-    },
-    {
-      "path": "media/capokids-2026-12-16-tip-kitchen-drum-solo.mp4",
-      "bytes": 4395711
-    },
-    {
-      "path": "media/capokids-2026-12-17-1-consistency-tiktok.mp4",
-      "bytes": 4414671
-    },
-    {
-      "path": "media/capokids-2026-12-17-1-consistency.mp4",
-      "bytes": 4414671
-    },
-    {
-      "path": "media/capokids-2026-12-17-km-circle-squad-tiktok.mp4",
-      "bytes": 4611911
-    },
-    {
-      "path": "media/capokids-2026-12-17-km-circle-squad.mp4",
-      "bytes": 4611911
-    },
-    {
-      "path": "media/capokids-2026-12-17-tip-teach-me-that-tiktok.mp4",
-      "bytes": 4410144
-    },
-    {
-      "path": "media/capokids-2026-12-17-tip-teach-me-that.mp4",
-      "bytes": 4410144
-    },
-    {
-      "path": "media/capokids-2026-12-18-2-variety-tiktok.mp4",
-      "bytes": 5091784
-    },
-    {
-      "path": "media/capokids-2026-12-18-2-variety.mp4",
-      "bytes": 5091784
-    },
-    {
-      "path": "media/capokids-2026-12-18-tip-superpower-check-tiktok.mp4",
-      "bytes": 4769556
-    },
-    {
-      "path": "media/capokids-2026-12-18-tip-superpower-check.mp4",
-      "bytes": 4769556
-    },
-    {
-      "path": "media/capokids-2026-12-19-3-growth-tiktok.mp4",
-      "bytes": 4828667
-    },
-    {
-      "path": "media/capokids-2026-12-19-3-growth.mp4",
-      "bytes": 4828667
-    },
-    {
-      "path": "media/capokids-2026-12-19-km-out-and-about-tiktok.mp4",
-      "bytes": 4511643
-    },
-    {
-      "path": "media/capokids-2026-12-19-km-out-and-about.mp4",
-      "bytes": 4511643
-    },
-    {
-      "path": "media/capokids-2026-12-19-tip-routine-magic-tiktok.mp4",
-      "bytes": 4455735
-    },
-    {
-      "path": "media/capokids-2026-12-19-tip-routine-magic.mp4",
-      "bytes": 4455735
-    },
-    {
-      "path": "media/capokids-2026-12-20-4-connection-tiktok.mp4",
-      "bytes": 4596889
-    },
-    {
-      "path": "media/capokids-2026-12-20-4-connection.mp4",
-      "bytes": 4596889
-    },
-    {
-      "path": "media/capokids-2026-12-20-km-pencil-power-tiktok.mp4",
-      "bytes": 5003833
-    },
-    {
-      "path": "media/capokids-2026-12-20-km-pencil-power.mp4",
-      "bytes": 5003833
-    },
-    {
-      "path": "media/capokids-2026-12-21-5-contribution-tiktok.mp4",
-      "bytes": 4925193
-    },
-    {
-      "path": "media/capokids-2026-12-21-5-contribution.mp4",
-      "bytes": 4925193
-    },
-    {
-      "path": "media/capokids-2026-12-21-km-mix-it-up-tiktok.mp4",
-      "bytes": 4530115
-    },
-    {
-      "path": "media/capokids-2026-12-21-km-mix-it-up.mp4",
-      "bytes": 4530115
-    },
-    {
-      "path": "media/capokids-2026-12-21-tip-bedtime-brag-tiktok.mp4",
-      "bytes": 4192266
-    },
-    {
-      "path": "media/capokids-2026-12-21-tip-bedtime-brag.mp4",
-      "bytes": 4192266
-    },
-    {
       "path": "media/capokids-2026-12-22-km-beat-drop-tiktok.mp4",
       "bytes": 4307004
     },
@@ -507,22 +387,6 @@
     {
       "path": "media/capokids-2026-12-27-tip-routine-reset.mp4",
       "bytes": 4356093
-    },
-    {
-      "path": "media/capokids-2026-12-31-6-significance-tiktok.mp4",
-      "bytes": 4953643
-    },
-    {
-      "path": "media/capokids-2026-12-31-6-significance.mp4",
-      "bytes": 4953643
-    },
-    {
-      "path": "media/capokids-2026-12-31-km-snowman-season-tiktok.mp4",
-      "bytes": 4824725
-    },
-    {
-      "path": "media/capokids-2026-12-31-km-snowman-season.mp4",
-      "bytes": 4824725
     },
     {
       "path": "media/capokids-3-growth.mp4",
@@ -1146,6 +1010,6 @@
     }
   ],
   "unhosted_missing": [],
-  "jsdelivr_refs": 314,
-  "local_refs": 284
+  "jsdelivr_refs": 348,
+  "local_refs": 250
 }
