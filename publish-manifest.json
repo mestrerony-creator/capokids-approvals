@@ -1,9 +1,9 @@
 {
-  "built_at": "20261208182856",
-  "source_html_mtime": 1796772500.9957824,
+  "built_at": "20261209125121",
+  "source_html_mtime": 1796838628.5810409,
   "stats": {
     "posts.json": 264,
-    "local": 223,
+    "local": 235,
     "tree-original": 112,
     "tree-capokids-buffer-media-2": 8
   },
@@ -267,6 +267,38 @@
     {
       "path": "media/capokids-2026-11-21-flyer-batizado.jpg",
       "bytes": 457186
+    },
+    {
+      "path": "media/capokids-2026-12-29-km-roll-call-tiktok.mp4",
+      "bytes": 4502416
+    },
+    {
+      "path": "media/capokids-2026-12-29-km-roll-call.mp4",
+      "bytes": 4502416
+    },
+    {
+      "path": "media/capokids-2026-12-29-tip-sweet-stripes-tiktok.mp4",
+      "bytes": 4918279
+    },
+    {
+      "path": "media/capokids-2026-12-29-tip-sweet-stripes.mp4",
+      "bytes": 4918279
+    },
+    {
+      "path": "media/capokids-2026-12-30-4-consistency-tiktok.mp4",
+      "bytes": 4387797
+    },
+    {
+      "path": "media/capokids-2026-12-30-4-consistency.mp4",
+      "bytes": 4387797
+    },
+    {
+      "path": "media/capokids-2026-12-30-tip-tree-mendous-tiktok.mp4",
+      "bytes": 4684141
+    },
+    {
+      "path": "media/capokids-2026-12-30-tip-tree-mendous.mp4",
+      "bytes": 4684141
     },
     {
       "path": "media/capokids-3-growth.mp4",
@@ -877,6 +909,22 @@
       "bytes": 41488
     },
     {
+      "path": "media/posters/capokids-2026-12-29-km-roll-call.jpg",
+      "bytes": 38992
+    },
+    {
+      "path": "media/posters/capokids-2026-12-29-tip-sweet-stripes.jpg",
+      "bytes": 41623
+    },
+    {
+      "path": "media/posters/capokids-2026-12-30-4-consistency.jpg",
+      "bytes": 56788
+    },
+    {
+      "path": "media/posters/capokids-2026-12-30-tip-tree-mendous.jpg",
+      "bytes": 53829
+    },
+    {
       "path": "media/posters/capokids-2026-12-31-6-significance.jpg",
       "bytes": 42872
     },
@@ -903,5 +951,5 @@
   ],
   "unhosted_missing": [],
   "jsdelivr_refs": 384,
-  "local_refs": 223
+  "local_refs": 235
 }
