@@ -1,9 +1,9 @@
 {
-  "built_at": "20261209125121",
-  "source_html_mtime": 1796838628.5810409,
+  "built_at": "20261210124743",
+  "source_html_mtime": 1796924771.553151,
   "stats": {
     "posts.json": 264,
-    "local": 235,
+    "local": 259,
     "tree-original": 112,
     "tree-capokids-buffer-media-2": 8
   },
@@ -299,6 +299,70 @@
     {
       "path": "media/capokids-2026-12-30-tip-tree-mendous.mp4",
       "bytes": 4684141
+    },
+    {
+      "path": "media/capokids-2026-12-31-tip-sort-it-out-tiktok.mp4",
+      "bytes": 4549883
+    },
+    {
+      "path": "media/capokids-2026-12-31-tip-sort-it-out.mp4",
+      "bytes": 4549883
+    },
+    {
+      "path": "media/capokids-2027-01-01-1-consistency-tiktok.mp4",
+      "bytes": 4413846
+    },
+    {
+      "path": "media/capokids-2027-01-01-1-consistency.mp4",
+      "bytes": 4413846
+    },
+    {
+      "path": "media/capokids-2027-01-01-km-shop-pals-tiktok.mp4",
+      "bytes": 4408537
+    },
+    {
+      "path": "media/capokids-2027-01-01-km-shop-pals.mp4",
+      "bytes": 4408537
+    },
+    {
+      "path": "media/capokids-2027-01-02-2-variety-tiktok.mp4",
+      "bytes": 4323532
+    },
+    {
+      "path": "media/capokids-2027-01-02-2-variety.mp4",
+      "bytes": 4323532
+    },
+    {
+      "path": "media/capokids-2027-01-02-km-splish-squish-tiktok.mp4",
+      "bytes": 4948393
+    },
+    {
+      "path": "media/capokids-2027-01-02-km-splish-squish.mp4",
+      "bytes": 4948393
+    },
+    {
+      "path": "media/capokids-2027-01-02-tip-backseat-band-tiktok.mp4",
+      "bytes": 4592761
+    },
+    {
+      "path": "media/capokids-2027-01-02-tip-backseat-band.mp4",
+      "bytes": 4592761
+    },
+    {
+      "path": "media/capokids-2027-01-03-3-growth-tiktok.mp4",
+      "bytes": 4568089
+    },
+    {
+      "path": "media/capokids-2027-01-03-3-growth.mp4",
+      "bytes": 4568089
+    },
+    {
+      "path": "media/capokids-2027-01-03-tip-play-corner-tiktok.mp4",
+      "bytes": 4566373
+    },
+    {
+      "path": "media/capokids-2027-01-03-tip-play-corner.mp4",
+      "bytes": 4566373
     },
     {
       "path": "media/capokids-3-growth.mp4",
@@ -933,6 +997,38 @@
       "bytes": 40689
     },
     {
+      "path": "media/posters/capokids-2026-12-31-tip-sort-it-out.jpg",
+      "bytes": 58685
+    },
+    {
+      "path": "media/posters/capokids-2027-01-01-1-consistency.jpg",
+      "bytes": 48146
+    },
+    {
+      "path": "media/posters/capokids-2027-01-01-km-shop-pals.jpg",
+      "bytes": 42052
+    },
+    {
+      "path": "media/posters/capokids-2027-01-02-2-variety.jpg",
+      "bytes": 35776
+    },
+    {
+      "path": "media/posters/capokids-2027-01-02-km-splish-squish.jpg",
+      "bytes": 43468
+    },
+    {
+      "path": "media/posters/capokids-2027-01-02-tip-backseat-band.jpg",
+      "bytes": 36923
+    },
+    {
+      "path": "media/posters/capokids-2027-01-03-3-growth.jpg",
+      "bytes": 37649
+    },
+    {
+      "path": "media/posters/capokids-2027-01-03-tip-play-corner.jpg",
+      "bytes": 33199
+    },
+    {
       "path": "media/posters/capokids-3-growth.jpg",
       "bytes": 63667
     },
@@ -951,5 +1047,5 @@
   ],
   "unhosted_missing": [],
   "jsdelivr_refs": 384,
-  "local_refs": 235
+  "local_refs": 259
 }
