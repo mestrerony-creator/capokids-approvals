@@ -1,9 +1,9 @@
 {
-  "built_at": "20261214095340",
-  "source_html_mtime": 1797259987.2474945,
+  "built_at": "20261214113709",
+  "source_html_mtime": 1797266183.259601,
   "stats": {
-    "posts.json": 288,
-    "local": 298,
+    "posts.json": 330,
+    "local": 256,
     "tree-original": 112,
     "tree-capokids-buffer-media-2": 8
   },
@@ -267,174 +267,6 @@
     {
       "path": "media/capokids-2026-11-21-flyer-batizado.jpg",
       "bytes": 457186
-    },
-    {
-      "path": "media/capokids-2027-01-04-4-connection-tiktok.mp4",
-      "bytes": 4822290
-    },
-    {
-      "path": "media/capokids-2027-01-04-4-connection.mp4",
-      "bytes": 4822290
-    },
-    {
-      "path": "media/capokids-2027-01-04-km-drum-break-tiktok.mp4",
-      "bytes": 4977597
-    },
-    {
-      "path": "media/capokids-2027-01-04-km-drum-break.mp4",
-      "bytes": 4977597
-    },
-    {
-      "path": "media/capokids-2027-01-04-tip-try-day-monday-tiktok.mp4",
-      "bytes": 4604699
-    },
-    {
-      "path": "media/capokids-2027-01-04-tip-try-day-monday.mp4",
-      "bytes": 4604699
-    },
-    {
-      "path": "media/capokids-2027-01-05-5-contribution-tiktok.mp4",
-      "bytes": 4893672
-    },
-    {
-      "path": "media/capokids-2027-01-05-5-contribution.mp4",
-      "bytes": 4893672
-    },
-    {
-      "path": "media/capokids-2027-01-05-km-gold-star-kid-tiktok.mp4",
-      "bytes": 5576458
-    },
-    {
-      "path": "media/capokids-2027-01-05-km-gold-star-kid.mp4",
-      "bytes": 5576458
-    },
-    {
-      "path": "media/capokids-2027-01-05-tip-same-time-tomorrow-tiktok.mp4",
-      "bytes": 5042183
-    },
-    {
-      "path": "media/capokids-2027-01-05-tip-same-time-tomorrow.mp4",
-      "bytes": 5042183
-    },
-    {
-      "path": "media/capokids-2027-01-06-6-significance-tiktok.mp4",
-      "bytes": 5353181
-    },
-    {
-      "path": "media/capokids-2027-01-06-6-significance.mp4",
-      "bytes": 5353181
-    },
-    {
-      "path": "media/capokids-2027-01-06-km-wobble-to-wow-tiktok.mp4",
-      "bytes": 4147064
-    },
-    {
-      "path": "media/capokids-2027-01-06-km-wobble-to-wow.mp4",
-      "bytes": 4147064
-    },
-    {
-      "path": "media/capokids-2027-01-06-tip-snack-chat-tiktok.mp4",
-      "bytes": 5383445
-    },
-    {
-      "path": "media/capokids-2027-01-06-tip-snack-chat.mp4",
-      "bytes": 5383445
-    },
-    {
-      "path": "media/capokids-2027-01-07-1-consistency-tiktok.mp4",
-      "bytes": 4577370
-    },
-    {
-      "path": "media/capokids-2027-01-07-1-consistency.mp4",
-      "bytes": 4577370
-    },
-    {
-      "path": "media/capokids-2027-01-07-km-share-squad-tiktok.mp4",
-      "bytes": 4540575
-    },
-    {
-      "path": "media/capokids-2027-01-07-km-share-squad.mp4",
-      "bytes": 4540575
-    },
-    {
-      "path": "media/capokids-2027-01-07-tip-cushion-course-tiktok.mp4",
-      "bytes": 4047362
-    },
-    {
-      "path": "media/capokids-2027-01-07-tip-cushion-course.mp4",
-      "bytes": 4047362
-    },
-    {
-      "path": "media/capokids-2027-01-08-2-variety-tiktok.mp4",
-      "bytes": 4704068
-    },
-    {
-      "path": "media/capokids-2027-01-08-2-variety.mp4",
-      "bytes": 4704068
-    },
-    {
-      "path": "media/capokids-2027-01-08-km-circle-of-friends-tiktok.mp4",
-      "bytes": 4626178
-    },
-    {
-      "path": "media/capokids-2027-01-08-km-circle-of-friends.mp4",
-      "bytes": 4626178
-    },
-    {
-      "path": "media/capokids-2027-01-08-tip-brag-jar-tiktok.mp4",
-      "bytes": 4580168
-    },
-    {
-      "path": "media/capokids-2027-01-08-tip-brag-jar.mp4",
-      "bytes": 4580168
-    },
-    {
-      "path": "media/capokids-2027-01-09-3-growth-tiktok.mp4",
-      "bytes": 5313897
-    },
-    {
-      "path": "media/capokids-2027-01-09-3-growth.mp4",
-      "bytes": 5313897
-    },
-    {
-      "path": "media/capokids-2027-01-09-km-saturday-regulars-tiktok.mp4",
-      "bytes": 4832167
-    },
-    {
-      "path": "media/capokids-2027-01-09-km-saturday-regulars.mp4",
-      "bytes": 4832167
-    },
-    {
-      "path": "media/capokids-2027-01-09-tip-give-one-away-tiktok.mp4",
-      "bytes": 5409948
-    },
-    {
-      "path": "media/capokids-2027-01-09-tip-give-one-away.mp4",
-      "bytes": 5409948
-    },
-    {
-      "path": "media/capokids-2027-01-10-4-connection-tiktok.mp4",
-      "bytes": 4183472
-    },
-    {
-      "path": "media/capokids-2027-01-10-4-connection.mp4",
-      "bytes": 4183472
-    },
-    {
-      "path": "media/capokids-2027-01-10-km-field-trip-mode-tiktok.mp4",
-      "bytes": 5105007
-    },
-    {
-      "path": "media/capokids-2027-01-10-km-field-trip-mode.mp4",
-      "bytes": 5105007
-    },
-    {
-      "path": "media/capokids-2027-01-10-tip-show-and-tell-tiktok.mp4",
-      "bytes": 5610169
-    },
-    {
-      "path": "media/capokids-2027-01-10-tip-show-and-tell.mp4",
-      "bytes": 5610169
     },
     {
       "path": "media/capokids-3-growth.mp4",
@@ -1202,6 +1034,6 @@
     }
   ],
   "unhosted_missing": [],
-  "jsdelivr_refs": 408,
-  "local_refs": 298
+  "jsdelivr_refs": 450,
+  "local_refs": 256
 }
