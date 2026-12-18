@@ -1,9 +1,9 @@
 {
-  "built_at": "20261218165837",
-  "source_html_mtime": 1797631077.449619,
+  "built_at": "20261218173036",
+  "source_html_mtime": 1797633005.5549507,
   "stats": {
-    "posts.json": 331,
-    "local": 319,
+    "posts.json": 373,
+    "local": 277,
     "tree-original": 112,
     "tree-capokids-buffer-media-2": 8
   },
@@ -267,174 +267,6 @@
     {
       "path": "media/capokids-2026-11-21-flyer-batizado.jpg",
       "bytes": 457186
-    },
-    {
-      "path": "media/capokids-2027-01-11-5-contribution-tiktok.mp4",
-      "bytes": 4270840
-    },
-    {
-      "path": "media/capokids-2027-01-11-5-contribution.mp4",
-      "bytes": 4270840
-    },
-    {
-      "path": "media/capokids-2027-01-11-km-suds-star-tiktok.mp4",
-      "bytes": 5256995
-    },
-    {
-      "path": "media/capokids-2027-01-11-km-suds-star.mp4",
-      "bytes": 5256995
-    },
-    {
-      "path": "media/capokids-2027-01-11-tip-move-time-monday-tiktok.mp4",
-      "bytes": 4668562
-    },
-    {
-      "path": "media/capokids-2027-01-11-tip-move-time-monday.mp4",
-      "bytes": 4668562
-    },
-    {
-      "path": "media/capokids-2027-01-12-6-significance-tiktok.mp4",
-      "bytes": 5174064
-    },
-    {
-      "path": "media/capokids-2027-01-12-6-significance.mp4",
-      "bytes": 5174064
-    },
-    {
-      "path": "media/capokids-2027-01-12-km-little-strokes-tiktok.mp4",
-      "bytes": 5143618
-    },
-    {
-      "path": "media/capokids-2027-01-12-km-little-strokes.mp4",
-      "bytes": 5143618
-    },
-    {
-      "path": "media/capokids-2027-01-12-tip-buddy-walk-tiktok.mp4",
-      "bytes": 5265972
-    },
-    {
-      "path": "media/capokids-2027-01-12-tip-buddy-walk.mp4",
-      "bytes": 5265972
-    },
-    {
-      "path": "media/capokids-2027-01-13-1-consistency-tiktok.mp4",
-      "bytes": 4517754
-    },
-    {
-      "path": "media/capokids-2027-01-13-1-consistency.mp4",
-      "bytes": 4517754
-    },
-    {
-      "path": "media/capokids-2027-01-13-km-block-by-block-tiktok.mp4",
-      "bytes": 4557746
-    },
-    {
-      "path": "media/capokids-2027-01-13-km-block-by-block.mp4",
-      "bytes": 4557746
-    },
-    {
-      "path": "media/capokids-2027-01-13-tip-backwards-day-tiktok.mp4",
-      "bytes": 4545502
-    },
-    {
-      "path": "media/capokids-2027-01-13-tip-backwards-day.mp4",
-      "bytes": 4545502
-    },
-    {
-      "path": "media/capokids-2027-01-14-2-variety-tiktok.mp4",
-      "bytes": 4681810
-    },
-    {
-      "path": "media/capokids-2027-01-14-2-variety.mp4",
-      "bytes": 4681810
-    },
-    {
-      "path": "media/capokids-2027-01-14-km-logo-wall-crew-tiktok.mp4",
-      "bytes": 5601435
-    },
-    {
-      "path": "media/capokids-2027-01-14-km-logo-wall-crew.mp4",
-      "bytes": 5601435
-    },
-    {
-      "path": "media/capokids-2027-01-14-tip-one-thing-you-tiktok.mp4",
-      "bytes": 4521829
-    },
-    {
-      "path": "media/capokids-2027-01-14-tip-one-thing-you.mp4",
-      "bytes": 4521829
-    },
-    {
-      "path": "media/capokids-2027-01-15-3-growth-tiktok.mp4",
-      "bytes": 4362384
-    },
-    {
-      "path": "media/capokids-2027-01-15-3-growth.mp4",
-      "bytes": 4362384
-    },
-    {
-      "path": "media/capokids-2027-01-15-km-balance-crew-tiktok.mp4",
-      "bytes": 5394907
-    },
-    {
-      "path": "media/capokids-2027-01-15-km-balance-crew.mp4",
-      "bytes": 5394907
-    },
-    {
-      "path": "media/capokids-2027-01-15-tip-helper-of-the-day-tiktok.mp4",
-      "bytes": 4181570
-    },
-    {
-      "path": "media/capokids-2027-01-15-tip-helper-of-the-day.mp4",
-      "bytes": 4181570
-    },
-    {
-      "path": "media/capokids-2027-01-16-4-connection-tiktok.mp4",
-      "bytes": 4969243
-    },
-    {
-      "path": "media/capokids-2027-01-16-4-connection.mp4",
-      "bytes": 4969243
-    },
-    {
-      "path": "media/capokids-2027-01-16-km-color-splash-saturday-tiktok.mp4",
-      "bytes": 4840721
-    },
-    {
-      "path": "media/capokids-2027-01-16-km-color-splash-saturday.mp4",
-      "bytes": 4840721
-    },
-    {
-      "path": "media/capokids-2027-01-16-tip-almost-club-tiktok.mp4",
-      "bytes": 5471409
-    },
-    {
-      "path": "media/capokids-2027-01-16-tip-almost-club.mp4",
-      "bytes": 5471409
-    },
-    {
-      "path": "media/capokids-2027-01-17-5-contribution-tiktok.mp4",
-      "bytes": 5511671
-    },
-    {
-      "path": "media/capokids-2027-01-17-5-contribution.mp4",
-      "bytes": 5511671
-    },
-    {
-      "path": "media/capokids-2027-01-17-km-mini-picasso-tiktok.mp4",
-      "bytes": 4644182
-    },
-    {
-      "path": "media/capokids-2027-01-17-km-mini-picasso.mp4",
-      "bytes": 4644182
-    },
-    {
-      "path": "media/capokids-2027-01-17-tip-sunday-reset-tiktok.mp4",
-      "bytes": 4923514
-    },
-    {
-      "path": "media/capokids-2027-01-17-tip-sunday-reset.mp4",
-      "bytes": 4923514
     },
     {
       "path": "media/capokids-3-growth.mp4",
@@ -1286,6 +1118,6 @@
     }
   ],
   "unhosted_missing": [],
-  "jsdelivr_refs": 451,
-  "local_refs": 319
+  "jsdelivr_refs": 493,
+  "local_refs": 277
 }
